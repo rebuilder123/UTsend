@@ -1,0 +1,15 @@
+/home/nikita/UTsend/utsend/build/all/app/CMakeFiles/utsend.desktop.dir
+/home/nikita/UTsend/utsend/build/all/app/CMakeFiles/utsend_FILES.dir
+/home/nikita/UTsend/utsend/build/all/app/CMakeFiles/edit_cache.dir
+/home/nikita/UTsend/utsend/build/all/app/CMakeFiles/rebuild_cache.dir
+/home/nikita/UTsend/utsend/build/all/app/CMakeFiles/list_install_components.dir
+/home/nikita/UTsend/utsend/build/all/app/CMakeFiles/install.dir
+/home/nikita/UTsend/utsend/build/all/app/CMakeFiles/install/local.dir
+/home/nikita/UTsend/utsend/build/all/app/CMakeFiles/install/strip.dir
+/home/nikita/UTsend/utsend/build/all/app/po/CMakeFiles/utsend.rebuilder123.pot.dir
+/home/nikita/UTsend/utsend/build/all/app/po/CMakeFiles/edit_cache.dir
+/home/nikita/UTsend/utsend/build/all/app/po/CMakeFiles/rebuild_cache.dir
+/home/nikita/UTsend/utsend/build/all/app/po/CMakeFiles/list_install_components.dir
+/home/nikita/UTsend/utsend/build/all/app/po/CMakeFiles/install.dir
+/home/nikita/UTsend/utsend/build/all/app/po/CMakeFiles/install/local.dir
+/home/nikita/UTsend/utsend/build/all/app/po/CMakeFiles/install/strip.dir

@@ -1,0 +1,15 @@
+{
+    "name": "utsend.rebuilder123",
+    "description": "localsend alternative for ubuntu touch",
+    "architecture": "$ENV{ARCH}",
+    "title": "UTsend",
+    "hooks": {
+        "utsend": {
+            "apparmor": "utsend.apparmor",
+            "desktop":  "utsend.desktop"
+        }
+    },
+    "version": "1.0.0",
+    "maintainer": "Nikita <nikitoska2283434@gmail.com>",
+    "framework": "ubuntu-sdk-20.04"
+}

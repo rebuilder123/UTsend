@@ -1,0 +1,3 @@
+# Hashes of file build rules.
+2dc545f224f6fab083915d5de0267774 CMakeFiles/utsend.desktop
+3182f79a515e33387fbf40ff6a605283 po/CMakeFiles/utsend.rebuilder123.pot

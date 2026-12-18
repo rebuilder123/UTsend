@@ -1,0 +1,7 @@
+/./manifest.json
+//utsend.apparmor
+//assets/logo.svg
+//src/example.py
+//src/main.py
+//qml/Main.qml
+//utsend.desktop
